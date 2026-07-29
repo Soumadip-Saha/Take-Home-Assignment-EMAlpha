@@ -1,0 +1,38 @@
+[project]
+name = "local-news-pipeline"
+version = "0.1.0"
+description = "V0 local-language financial news pipeline"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "httpx>=0.27",
+    "feedparser>=6.0",
+    "trafilatura>=1.12",
+    "openai>=1.54",
+    "langgraph>=0.2.45",
+    "langchain-openai>=0.2.8",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "pyyaml>=6.0",
+    "aiosqlite>=0.20",
+    "tenacity>=9.0",
+    "langdetect>=1.0.9",
+    "python-dotenv>=1.0",
+    "numpy>=2.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "respx>=0.21",
+    "pytest-cov>=7.1.0",
+]

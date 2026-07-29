@@ -1,0 +1,82 @@
+[
+  {
+    "query": "日本銀行 金融政策",
+    "article": {
+      "title": "今日の注目スケジュール：工作機械受注、豪消費者物価指数、米FOMC政策金利発表など（FISCO 株・企業報）｜ｄメニューニュース",
+      "publisher": "Dmenuニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/fisco/business/fisco-0009340020260729001",
+      "published_at": "2026-07-29T00:00:00+00:00",
+      "language": "ja"
+    },
+    "relevance": {
+      "score": 0.49274172584215803,
+      "cosine": 0.4656679332256317,
+      "llm": 0.5
+    },
+    "sentiment": {
+      "label": "Neutral",
+      "score": 0.0,
+      "llm": 0.0
+    }
+  },
+  {
+    "query": "日本銀行 金融政策",
+    "article": {
+      "title": "円安進行で日銀会合に注目 暗号資産市場は円キャリー巻き戻し警戒",
+      "publisher": "DigitalToday",
+      "url": "https://www.digitaltoday.co.kr/jp/view/86635/yen-nears-40-year-low-crypto-market-watches-for-boj-tightening-signals",
+      "published_at": "2026-07-29T00:00:00+00:00",
+      "language": "ja"
+    },
+    "relevance": {
+      "score": 0.8389933943748474,
+      "cosine": 0.49299150705337524,
+      "llm": 1.0
+    },
+    "sentiment": {
+      "label": "Positive",
+      "score": 0.4194966971874237,
+      "llm": 0.5
+    }
+  },
+  {
+    "query": "Magyar Nemzeti Bank",
+    "article": {
+      "title": "Windisch László szerint hiba lenne, ha lemondana",
+      "publisher": "Telex",
+      "url": "https://telex.hu/gazdasag/2026/07/29/windisch-laszlo-asz-ellenorzes",
+      "published_at": "2026-07-29T00:00:00+00:00",
+      "language": "hu"
+    },
+    "relevance": {
+      "score": 0.27093147714932764,
+      "cosine": 0.4311976134777069,
+      "llm": 0.2
+    },
+    "sentiment": {
+      "label": "Neutral",
+      "score": 0.0,
+      "llm": 0.0
+    }
+  },
+  {
+    "query": "Magyar Nemzeti Bank",
+    "article": {
+      "title": "Hirtelen fizetőképessé váltak a magyarok",
+      "publisher": "Economx",
+      "url": "https://www.economx.hu/magyar-gazdasag/2026/07/29/hirtelen-fizetokepesse-valtak-a-magyarok",
+      "published_at": "2026-07-29T00:00:00+00:00",
+      "language": "hu"
+    },
+    "relevance": {
+      "score": 0.694438539478514,
+      "cosine": 0.47427812218666077,
+      "llm": 0.8
+    },
+    "sentiment": {
+      "label": "Neutral",
+      "score": 0.1388877078957028,
+      "llm": 0.2
+    }
+  }
+]

@@ -1,0 +1,39 @@
+# Local-Language Financial News Pipeline — runtime configuration.
+# Loaded by app/config/settings.py. Secrets (OPENAI_API_KEY, DB_PATH, etc.) live in .env, not here.
+
+queries:
+  - query: "日本銀行 金融政策"
+    country: JP
+    language: ja
+  - query: "Magyar Nemzeti Bank"
+    country: HU
+    language: hu
+
+discovery:
+  max_articles_per_query: 20
+  recency_hours: 48
+  rate_limit_per_sec: 1.0
+
+extraction:
+  max_retries: 3
+  backoff_base_sec: 2
+  timeout_sec: 20
+  min_text_chars: 250
+
+dedup:
+  near_duplicate_threshold: 0.92
+
+scoring:
+  relevance_weights:
+    cosine: 0.35
+    llm: 0.65
+  relevance_min_store: 0.0
+  sentiment_neutral_band: 0.15
+
+models:
+  chat: "gpt-4o-mini"
+  embedding: "text-embedding-3-small"
+  validate_on_startup: true
+
+runtime:
+  max_concurrent_articles: 8

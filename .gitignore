@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# secrets
+.env
+
+# runtime data (sqlite db + WAL files)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# logs
+*.log
